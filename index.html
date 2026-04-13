@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Industries — Premium Electrical Solutions</title>
+  <meta name="description"
+    content="Rohit Industries manufactures high-quality electrical switches, sockets, fan regulators, modular plates & surface boxes. Powering safe & reliable connections since establishment." />
+  <meta name="keywords"
+    content="electrical switches, sockets, fan regulators, modular plates, surface boxes, Rohit Industries, Baddi, electrical manufacturer" />
+  <meta name="author" content="Rohit Industries" />
+  <meta name="theme-color" content="#0A1A2F" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/products.css" />
+  <link rel="stylesheet" href="css/features.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <!-- ═══════════════════ PRELOADER ═══════════════════ -->
+  <div id="preloader" class="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__ring"></div>
+      <div class="preloader__ring"></div>
+      <div class="preloader__ring"></div>
+      <span class="preloader__text">ROHIT INDUSTRIES</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo" id="nav-logo">
+        <span class="navbar__logo-icon">⚡</span>
+        <span class="navbar__logo-text">ROHIT<span class="accent">INDUSTRIES</span></span>
+      </a>
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="#hero" class="navbar__link active" data-section="hero">Home</a></li>
+        <li><a href="#products" class="navbar__link" data-section="products">Products</a></li>
+        <li><a href="#features" class="navbar__link" data-section="features">Why Us</a></li>
+        <li><a href="#about" class="navbar__link" data-section="about">About</a></li>
+        <li><a href="#contact" class="navbar__link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero__sticky">
+      <canvas id="hero-canvas" class="hero__canvas"></canvas>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <div class="hero__badge reveal-up">
+          <span class="hero__badge-dot"></span>
+          Premium Electrical Manufacturing
+        </div>
+        <h1 class="hero__title">
+          <span class="hero__title-line reveal-up" style="--delay: 0.1s">Rohit</span>
+          <span class="hero__title-line reveal-up accent-glow" style="--delay: 0.25s">Industries</span>
+        </h1>
+        <p class="hero__subtitle reveal-up" style="--delay: 0.4s">Powering Safe &amp; Reliable Connections</p>
+        <div class="hero__cta reveal-up" style="--delay: 0.55s">
+          <a href="#products" class="btn btn--primary" id="hero-cta-products">
+            <span>Explore Products</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn--outline" id="hero-cta-contact">
+            <span>Get in Touch</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator" id="scroll-indicator">
+        <span class="hero__scroll-text">Scroll to explore</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+      <div class="hero__progress">
+        <div class="hero__progress-bar" id="hero-progress"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PRODUCTS SECTION ═══════════════════ -->
+  <section id="products" class="products section">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag reveal-up">Our Products</span>
+        <h2 class="section__title reveal-up">Premium Electrical<br /><span class="accent-glow">Solutions</span></h2>
+        <p class="section__desc reveal-up">Crafted with precision for safety, durability, and modern aesthetics.</p>
+      </div>
+      <div class="products__grid" id="products-grid">
+        <!-- Product cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WHY CHOOSE US ═══════════════════ -->
+  <section id="features" class="features section">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag reveal-up">Why Choose Us</span>
+        <h2 class="section__title reveal-up">Built on Trust,<br /><span class="accent-glow">Driven by Quality</span>
+        </h2>
+        <p class="section__desc reveal-up">Every product from Rohit Industries is a promise of excellence.</p>
+      </div>
+      <div class="features__grid" id="features-grid">
+        <!-- Feature cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+  <section id="about" class="about section">
+    <div class="about__parallax-bg"></div>
+    <div class="container about__container">
+      <div class="about__content">
+        <span class="section__tag reveal-up">About Us</span>
+        <h2 class="section__title reveal-up" style="text-align:left">A Legacy of<br /><span
+            class="accent-glow">Electrical Excellence</span></h2>
+        <p class="about__text reveal-up">
+          Rohit Industries is a leading manufacturer of premium electrical accessories based in the industrial hub of
+          Baddi, Himachal Pradesh. With years of dedicated craftsmanship, we specialize in producing high-quality
+          switches, sockets, fan regulators, modular plates, and surface boxes.
+        </p>
+        <p class="about__text reveal-up">
+          Our commitment to innovation and safety drives us to create products that meet international standards while
+          serving the needs of modern homes and industries. Every product undergoes rigorous quality testing to ensure
+          reliability and longevity.
+        </p>
+        <p class="about__text reveal-up">
+          From residential buildings to commercial establishments, Rohit Industries powers millions of connections —
+          safely, efficiently, and beautifully.
+        </p>
+        <div class="about__stats reveal-up">
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="500">0</span><span class="about__stat-suffix">+</span>
+            <span class="about__stat-label">Products</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="10000">0</span><span class="about__stat-suffix">+</span>
+            <span class="about__stat-label">Happy Customers</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="15">0</span><span class="about__stat-suffix">+</span>
+            <span class="about__stat-label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__visual reveal-up">
+        <div class="about__visual-card">
+          <div class="about__visual-glow"></div>
+          <div class="about__visual-icon">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg>
+          </div>
+          <span class="about__visual-text">Powering India's Future</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT SECTION ═══════════════════ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag reveal-up">Contact Us</span>
+        <h2 class="section__title reveal-up">Let's <span class="accent-glow">Connect</span></h2>
+        <p class="section__desc reveal-up">Reach out for inquiries, partnerships, or orders.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal-up">
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <div class="contact__card-content">
+              <h3>Owner</h3>
+              <p>Mr. Rohit Vij </p>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="contact__card-content">
+              <h3>Address</h3>
+              <p>Sai Road, Industrial Area,<br />Near Dawat Restaurant,<br />Baddi, Himachal Pradesh, 173205</p>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <div class="contact__card-content">
+              <h3>Business Inquiries</h3>
+              <p>Contact us for wholesale &amp; distribution partnerships</p>
+            </div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <div class="contact__card-content">
+              <h3>Industry</h3>
+              <p>Electrical Manufacturing &amp; Distribution</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact__map reveal-up">
+          <div class="contact__map-card">
+            <div class="contact__map-header">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Find Us on Map</span>
+            </div>
+            <iframe id="contact-map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.8!2d76.79!3d30.95!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDU3JzAwLjAiTiA3NsKwNDcnMjQuMCJF!5e0!3m2!1sen!2sin!4v1"
+              width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Rohit Industries Location"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="navbar__logo-icon">⚡</span>
+          <span class="footer__brand-name">ROHIT <span class="accent">INDUSTRIES</span></span>
+          <p class="footer__brand-desc">Powering safe &amp; reliable electrical connections for homes and industries
+            across India.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <a href="#hero">Home</a>
+          <a href="#products">Products</a>
+          <a href="#features">Why Us</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__links">
+          <h4>Products</h4>
+          <a href="#products">Switches</a>
+          <a href="#products">Sockets</a>
+          <a href="#products">Fan Regulators</a>
+          <a href="#products">Modular Plates</a>
+          <a href="#products">Surface Boxes</a>
+        </div>
+        <div class="footer__links">
+          <h4>Location</h4>
+          <p style="color:var(--text-secondary); font-size:0.9rem; line-height:1.6">
+            Sai Road, Industrial Area,<br />Near Dawat Restaurant,<br />Baddi, HP — 173205
+          </p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Rohit Industries. All rights reserved.</p>
+        <p>Crafted with ⚡ for excellence</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
